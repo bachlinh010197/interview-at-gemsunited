@@ -1,0 +1,86 @@
+[
+  {
+    "id": "gid://shopify/Product/1",
+    "handle": "classic-leather-bag",
+    "title": "Classic Leather Bag",
+    "description": "A timeless leather bag crafted from premium Italian leather. Perfect for everyday use.",
+    "descriptionHtml": "<p>A timeless leather bag crafted from premium Italian leather. Perfect for everyday use.</p>",
+    "vendor": "Gems United",
+    "productType": "Bags",
+    "tags": ["leather", "classic", "premium"],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-10-01T00:00:00Z",
+    "seo": { "title": "Classic Leather Bag | Gems United", "description": "A timeless leather bag crafted from premium Italian leather." },
+    "featuredImage": { "url": "/images/placeholder.svg", "altText": "Classic Leather Bag", "width": 800, "height": 800 },
+    "images": { "nodes": [{ "url": "/images/placeholder.svg", "altText": "Classic Leather Bag", "width": 800, "height": 800 }] },
+    "variants": {
+      "nodes": [
+        { "id": "gid://shopify/ProductVariant/1", "title": "Brown / Medium", "availableForSale": true, "price": { "amount": "129.99", "currencyCode": "USD" }, "compareAtPrice": { "amount": "159.99", "currencyCode": "USD" }, "selectedOptions": [{ "name": "Color", "value": "Brown" }, { "name": "Size", "value": "Medium" }] },
+        { "id": "gid://shopify/ProductVariant/2", "title": "Black / Medium", "availableForSale": true, "price": { "amount": "129.99", "currencyCode": "USD" }, "compareAtPrice": null, "selectedOptions": [{ "name": "Color", "value": "Black" }, { "name": "Size", "value": "Medium" }] }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/2",
+    "handle": "silk-scarf-collection",
+    "title": "Silk Scarf Collection",
+    "description": "Luxurious silk scarves with hand-painted patterns inspired by Mediterranean coastlines.",
+    "descriptionHtml": "<p>Luxurious silk scarves with hand-painted patterns inspired by Mediterranean coastlines.</p>",
+    "vendor": "Gems United",
+    "productType": "Accessories",
+    "tags": ["silk", "scarf", "luxury"],
+    "createdAt": "2024-02-10T00:00:00Z",
+    "updatedAt": "2024-09-20T00:00:00Z",
+    "seo": { "title": "Silk Scarf Collection | Gems United", "description": "Luxurious silk scarves with hand-painted patterns." },
+    "featuredImage": { "url": "/images/placeholder.svg", "altText": "Silk Scarf", "width": 800, "height": 800 },
+    "images": { "nodes": [{ "url": "/images/placeholder.svg", "altText": "Silk Scarf", "width": 800, "height": 800 }] },
+    "variants": {
+      "nodes": [
+        { "id": "gid://shopify/ProductVariant/3", "title": "Ocean Blue", "availableForSale": true, "price": { "amount": "89.99", "currencyCode": "USD" }, "compareAtPrice": null, "selectedOptions": [{ "name": "Pattern", "value": "Ocean Blue" }] },
+        { "id": "gid://shopify/ProductVariant/4", "title": "Sunset Rose", "availableForSale": true, "price": { "amount": "89.99", "currencyCode": "USD" }, "compareAtPrice": null, "selectedOptions": [{ "name": "Pattern", "value": "Sunset Rose" }] }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/3",
+    "handle": "minimalist-watch",
+    "title": "Minimalist Watch",
+    "description": "A sleek minimalist watch with Swiss movement and sapphire crystal glass.",
+    "descriptionHtml": "<p>A sleek minimalist watch with Swiss movement and sapphire crystal glass.</p>",
+    "vendor": "Gems United",
+    "productType": "Watches",
+    "tags": ["watch", "minimalist", "swiss"],
+    "createdAt": "2024-03-05T00:00:00Z",
+    "updatedAt": "2024-10-10T00:00:00Z",
+    "seo": { "title": "Minimalist Watch | Gems United", "description": "A sleek minimalist watch with Swiss movement." },
+    "featuredImage": { "url": "/images/placeholder.svg", "altText": "Minimalist Watch", "width": 800, "height": 800 },
+    "images": { "nodes": [{ "url": "/images/placeholder.svg", "altText": "Minimalist Watch", "width": 800, "height": 800 }] },
+    "variants": {
+      "nodes": [
+        { "id": "gid://shopify/ProductVariant/5", "title": "Silver / 40mm", "availableForSale": true, "price": { "amount": "249.99", "currencyCode": "USD" }, "compareAtPrice": { "amount": "299.99", "currencyCode": "USD" }, "selectedOptions": [{ "name": "Color", "value": "Silver" }, { "name": "Size", "value": "40mm" }] },
+        { "id": "gid://shopify/ProductVariant/6", "title": "Gold / 40mm", "availableForSale": false, "price": { "amount": "279.99", "currencyCode": "USD" }, "compareAtPrice": null, "selectedOptions": [{ "name": "Color", "value": "Gold" }, { "name": "Size", "value": "40mm" }] }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/4",
+    "handle": "gemstone-necklace",
+    "title": "Gemstone Necklace",
+    "description": "Elegant necklace featuring natural gemstones set in 18k gold-plated sterling silver.",
+    "descriptionHtml": "<p>Elegant necklace featuring natural gemstones set in 18k gold-plated sterling silver.</p>",
+    "vendor": "Gems United",
+    "productType": "Jewelry",
+    "tags": ["necklace", "gemstone", "gold"],
+    "createdAt": "2024-04-20T00:00:00Z",
+    "updatedAt": "2024-10-15T00:00:00Z",
+    "seo": { "title": "Gemstone Necklace | Gems United", "description": "Elegant necklace featuring natural gemstones." },
+    "featuredImage": { "url": "/images/placeholder.svg", "altText": "Gemstone Necklace", "width": 800, "height": 800 },
+    "images": { "nodes": [{ "url": "/images/placeholder.svg", "altText": "Gemstone Necklace", "width": 800, "height": 800 }] },
+    "variants": {
+      "nodes": [
+        { "id": "gid://shopify/ProductVariant/7", "title": "Ruby", "availableForSale": true, "price": { "amount": "199.99", "currencyCode": "USD" }, "compareAtPrice": null, "selectedOptions": [{ "name": "Stone", "value": "Ruby" }] },
+        { "id": "gid://shopify/ProductVariant/8", "title": "Emerald", "availableForSale": true, "price": { "amount": "219.99", "currencyCode": "USD" }, "compareAtPrice": null, "selectedOptions": [{ "name": "Stone", "value": "Emerald" }] }
+      ]
+    }
+  }
+]
